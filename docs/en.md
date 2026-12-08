@@ -182,4 +182,4 @@ least one second apart (it drops faster callers).
   are read only.
 - Never tested on a real thermostat.
 
-Atag and its logo are trademarks of Atag Verwarming Nederland B.V. This integration is unofficial and is not affiliated with, endorsed or sponsored by Atag Verwarming Nederland B.V.
+Atag and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by their respective owner.

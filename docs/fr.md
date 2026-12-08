@@ -196,4 +196,4 @@ rapprochés).
   sont en lecture seule.
 - Jamais testée sur un vrai thermostat.
 
-Atag et son logo sont des marques de Atag Verwarming Nederland B.V. Cette intégration est non officielle, sans lien avec Atag Verwarming Nederland B.V. ni approuvée par Atag Verwarming Nederland B.V.
+Atag et son logo sont des marques de leur titulaire. Cette intégration est non officielle, sans lien avec leur titulaire ni approuvée par lui.

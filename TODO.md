@@ -214,6 +214,7 @@ up to date at the end of every milestone.
   doubling to 10 min, one chain at a time (cleared on disconnection), the
   status saying so; the test button reads the configuration again and gives
   the real cause when it cannot.
+- 2026-12-08 — Trademark holder: unreadable (https://www.atag.nl returns 403, atag-one.com unreachable); notice reads "their respective owner".
 
 ## Ideas (not planned)
 
