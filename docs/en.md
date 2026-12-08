@@ -181,3 +181,5 @@ least one second apart (it drops faster callers).
 - The program (manual, vacation...) and the hot water mode (Comfort / Eco)
   are read only.
 - Never tested on a real thermostat.
+
+Atag and its logo are trademarks of Atag Verwarming Nederland B.V. This integration is unofficial and is not affiliated with, endorsed or sponsored by Atag Verwarming Nederland B.V.

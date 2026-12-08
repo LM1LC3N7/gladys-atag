@@ -93,3 +93,5 @@ decoding is checked against the test fixture of Home Assistant.
 **Actions → Release → Run workflow** (patch / minor / major): bumps the
 version in `package.json` and the manifest, rolls `CHANGELOG.md`, tags, builds
 the multi-arch image to GHCR and publishes the GitHub Release.
+
+Atag and its logo are trademarks of Atag Verwarming Nederland B.V. This integration is unofficial and is not affiliated with, endorsed or sponsored by Atag Verwarming Nederland B.V.

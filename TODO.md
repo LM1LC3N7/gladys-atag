@@ -90,6 +90,7 @@ up to date at the end of every milestone.
 
 ## Decisions
 
+- 2026-12-08 — Logo: not found; atag.nl returns 403 and atag-one.com is unreachable, no official logo could be read; trademark notice added, legal entity name to be checked
 - **Version**: 0.1.0 set by hand in `package.json`, `package-lock.json`, the
   manifest and the `docker_image` tag; the first Release (patch) gives 0.1.1.
 - **SDK `^0.16.0`** (2026-10-26, migration wave 1): 0.16.0 is on npm since

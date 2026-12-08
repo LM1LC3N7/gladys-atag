@@ -83,3 +83,5 @@ limitations under the License.
 The structure of the app, the handler wiring, the retry policy, the command
 checks and the pacing on a monotonic clock follow integrations of the same
 author, under the Apache License 2.0 of this repository.
+
+Atag and its logo are trademarks of Atag Verwarming Nederland B.V. This integration is unofficial and is not affiliated with, endorsed or sponsored by Atag Verwarming Nederland B.V.
